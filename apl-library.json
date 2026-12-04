@@ -1,0 +1,20 @@
+{
+  "name": "runtype",
+  "package": "runtype",
+  "version": "1.0.0",
+  "title": "مكتبة runtype — مكتبة runtype للغة APL للغة APL",
+  "description": "مكتبة runtype للغة APL. كلمات عربية للغة APL تلف حزمة runtype.",
+  "entry": "runtype_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "runtype"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "runtype"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-runtype"
+}
