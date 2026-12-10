@@ -3,7 +3,7 @@
  "package": "runtype",
  "version": "1.0.0",
  "title": "مكتبة runtype للغة APL",
- "description": "مكتبة runtype للغة APL. كلمات عربية للغة APL تلف حزمة runtype.",
+ "description": "إرسال الأنواع والتحقق منها وقت التشغيل بأسماء عربية: الأنواع والتحويل.",
  "entry": "runtype_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
